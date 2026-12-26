@@ -224,7 +224,7 @@ function isAllowedInCommandsChannel(message) {
 }
 
 const THUMBNAIL_URL = '';
-const BANNER_URL = 'https://imgur.com/88jUmqb';
+const BANNER_URL = 'https://imgur.com/67c8c6S';
 
 const RULES_FIELDS = [
   {
