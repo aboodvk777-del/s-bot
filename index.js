@@ -224,7 +224,7 @@ function isAllowedInCommandsChannel(message) {
 }
 
 const THUMBNAIL_URL = '';
-const BANNER_URL = 'https://imgur.com/67c8c6S';
+const BANNER_URL = 'https://media.discordapp.net/attachments/1566228803573907600/1586468707612364800/download_2.gif?ex=6b31699f&is=6b30181f&hm=7e3c19f81f6c271f09822ff6be8a0d8cec80b0aebc6f29cc96e02b8d5842b448';
 
 const RULES_FIELDS = [
   {
