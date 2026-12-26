@@ -198,7 +198,7 @@ function buildTopEmbed(guild, guildLevels) {
       : 'لا يوجد تفاعل صوتي بعد.';
 
   return new EmbedBuilder()
-    .setColor('#c88a4b')
+    .setColor('#ffffff')
     .setTitle('📋 لائحة متصدرين نقاط السيرفر')
     .addFields(
       {
@@ -224,7 +224,7 @@ function isAllowedInCommandsChannel(message) {
 }
 
 const THUMBNAIL_URL = '';
-const BANNER_URL = 'https://i.imgur.com/0J2KZkQ.gif';
+const BANNER_URL = 'https://imgur.com/a/ah4ZG4f';
 
 const RULES_FIELDS = [
   {
@@ -261,7 +261,7 @@ const RULES_CLOSING = 'وجودك معنا يعني التزامك بهذه ال
 
 function buildRulesEmbed() {
   const embed = new EmbedBuilder()
-    .setColor('#c88a4b')
+    .setColor('#ffffff')
     .setTitle('قوانين السيرفر - اقرأها قبل التفاعل')
     .addFields(...RULES_FIELDS, {
       name: '\u200b',
