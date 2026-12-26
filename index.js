@@ -224,7 +224,7 @@ function isAllowedInCommandsChannel(message) {
 }
 
 const THUMBNAIL_URL = '';
-const BANNER_URL = 'https://media.discordapp.net/attachments/1566228803573907600/1586467482971938916/251ebf5f-c24f-4821-8da4-97b9b26f6bd9.gif?ex=6b31687b&is=6b3016fb&hm=909e25418bf2e77e00847fab84faaaa656a6fa79d82f8db59f387cf17970cb93';
+const BANNER_URL = 'https://media.discordapp.net/attachments/1586437329520951447/1586473978644668509/34789799-3091-4d38-8589-dc8fcae726ee.gif?ex=6b316e87&is=6b301d07&hm=e61f7ef10cfbdbcc564b07d75af8623de24e63805cc132368f3ce7ca0428b26e';
 
 const RULES_FIELDS = [
   {
